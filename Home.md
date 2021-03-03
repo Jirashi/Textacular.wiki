@@ -4,6 +4,6 @@ Here you will find pages for numerous topics about Textacular
 
 ## Pages
 - [🛠️ Tools](https://github.com/Jirashi/Textacular/wiki/Tools)
-- 🎨 Themes
+- [🎨 Themes](https://github.com/Jirashi/Textacular/wiki/Themes)
 - ⚙️ Config
 - 🔮 Other
