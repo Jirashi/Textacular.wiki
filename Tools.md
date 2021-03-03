@@ -113,7 +113,7 @@ Opens up the theme menu.
 The "themeLibrary" table located in the config file holds all the themes you can choose from. The format goes as follows:  
 Theme name -> `"default-light": [` Theme colors -> `["#a5a7a2", "#ffffff", "#f7f9fa", "#f3f3f3", "#373b3d", "#369ada"],` Theme type -> `"light"],`
 
-> More info on themes can be found on the themes wiki page
+> More info on themes can be found on the [themes](https://github.com/Jirashi/Textacular/wiki/Themes) wiki page
 
 ***
 
